@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kbounce\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2024-08-27 16:38+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -67,7 +68,7 @@ msgid ""
 " Click to start a game"
 msgstr ""
 "Laipni lūdzam „KBounce“ spēlē.\n"
-" Klikšķiniet lai sāktu"
+" Klikšķiniet, lai sāktu"
 
 #: gamewidget.cpp:399
 #, kde-format
@@ -101,7 +102,7 @@ msgstr "%1 punkti: Kopējie līmeņa punkti\n"
 #: gamewidget.cpp:406
 #, kde-format
 msgid "On to level %1. Remember you get %2 lives this time!"
-msgstr "Iet uz %1. līmeni. Atceries, šoreiz dabūsi %2 dzīvības!"
+msgstr "Uz %1. līmeni. Atcerieties, ka šoreiz jums būs %2 dzīvības!"
 
 #: gamewidget.cpp:409
 #, kde-format
@@ -110,7 +111,7 @@ msgid ""
 " Click to start a game"
 msgstr ""
 "Spēles beigas.\n"
-" Klikšķiniet lai sāktu"
+" Klikšķiniet, lai sāktu"
 
 #. i18n: ectx: label, entry (PlaySounds), group (Sound)
 #: kbounce.kcfg:16
@@ -122,7 +123,7 @@ msgstr "Vai atskaņot skaņas."
 #: kbounceui.rc:17
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #: main.cpp:44
 #, kde-format
@@ -161,7 +162,7 @@ msgstr "Sandro Sigala"
 #: main.cpp:57
 #, kde-format
 msgid "Highscore"
-msgstr "Rekordu tabula"
+msgstr "Labāko rezultātu tabula"
 
 #: main.cpp:60
 #, kde-format
@@ -181,7 +182,7 @@ msgstr "Tomasz Boczkowski"
 #: main.cpp:65
 #, kde-format
 msgid "Port to KDE4. Current maintainer"
-msgstr "KDE 4 ports. Pašreizējais uzturētājs"
+msgstr "Portēšana uz KDE 4. Pašreizējais uzturētājs"
 
 #: main.cpp:68
 #, kde-format
@@ -191,7 +192,7 @@ msgstr "Dmitry Suzdalev"
 #: main.cpp:69
 #, kde-format
 msgid "Port to QGraphicsView framework"
-msgstr "„QGraphicsView“ satvara ports"
+msgstr "Portēšana uz „QGraphicsView“ ietvaru"
 
 #: main.cpp:72
 #, kde-format
