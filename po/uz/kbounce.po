@@ -61,7 +61,7 @@ msgid ""
 "Welcome to KBounce.\n"
 " Click to start a game"
 msgstr ""
-"KBounceʼga xuş kelibsiz.\n"
+"KBouncega xuş kelibsiz.\n"
 " Öyinni boşlaş uçun bosing"
 
 #: gamewidget.cpp:399
